@@ -1,0 +1,41 @@
+# Týdenní rozpis prací
+###Historie dokumentu
+
+<table>
+  <thead>
+    <tr><td>Datum</td><td>Verze</td><td>Popis</td><td>Autor</td></tr>
+  </thead>
+  <tbody>
+    <tr><td>5. 3. 2016</td><td>1.0</td><td>Rozpis prací převeden na Wiki</td><td>David Bohmann</td></tr>
+    <tr><td>5. 3. 2016</td><td>1.1</td><td>Přidán již splněný rozpis na 3.týden</td><td>David Bohmann</td></tr>
+    <tr><td>5. 3. 2016</td><td>1.2</td><td>Přidán rozpis na 4.týden, položka CELKEM</td><td>David Bohmann</td></tr>
+    <tr><td>14. 3. 2016</td><td>1.3</td><td>Přidán rozpis na 5.týden, vyplněn čas za 4. týden</td><td>David Bohmann</td></tr>
+  </tbody>
+</table>
+___
+
+Od třetího týdne semestru je zde rozepsán podrobný rozpis prací, který je pravidelně aktualizován.
+Celková časová náročnost je odhadována na 150-200 hod
+<table>
+  <thead>
+    <tr><td>Týden</td><td>Úkol</td><td>Osoba</td><td>Odhad čas</td><td>Čas</td></tr>
+  </thead>
+  <tbody>
+    <tr><td>3</td><td>Schůzka se zadavatelem</td><td>Všichni</td><td>1 hod/os</td><td>1 hod/os</td></tr>
+    <tr><td>3</td><td>Vytvoření projektu na GitHub</td><td>David Bohmann</td><td>1 hod</td><td>2 hod</td></tr>
+    <tr><td>3</td><td>Schůzka týmu, rozběhání programu</td><td>Všichni</td><td>2 hod/os</td><td>2 hod/os</td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>4</td><td>Ganttův diagram, WBS, prohlášení</td><td>David Bohmann</td><td>3 hod</td><td>3 hod</td></tr>
+    <tr><td>4</td><td>Naučit se s GitHub, Wiki, Issues, atd</td><td>Všichni</td><td>4 hod/os</td><td>5 hod/os</td></tr>
+    <tr><td>4</td><td>Specifikace požadavků</td><td>Miroslav Havlíček</td><td>6 hod</td><td>8 hod</td></tr>
+    <tr><td>4</td><td>Struktura programu guess_the_number</td><td>Miroslav Havlíček + David Bohmann</td><td>4 hod/os</td><td>3 hod/os</td></tr>
+    <tr><td>4</td><td>Struktura knihovny DeepLearning4J</td><td>Přemysl Kouba</td><td>4 hod</td><td>5 hod</td></tr><tr>
+    <tr><td>4</td><td>Schůzka se zadavatelem</td><td>Všichni</td><td>1 hod/os</td><td>1 hod/os</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td>Seznámení s Maven</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
+<tr><td>5</td><td>První menší programy na rozběhání DeepLearning</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
+<tr><td>5</td><td>Objektová analýza</td><td>Přemysl Kouba</td><td>6 hod</td><td>...</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+   <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>51 hod</td></tr>
+  </tbody>
+</table>
