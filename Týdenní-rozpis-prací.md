@@ -32,9 +32,9 @@ Celková časová náročnost je odhadována na 150-200 hod
     <tr><td>4</td><td>Struktura knihovny DeepLearning4J</td><td>Přemysl Kouba</td><td>4 hod</td><td>5 hod</td></tr><tr>
     <tr><td>4</td><td>Schůzka se zadavatelem</td><td>Všichni</td><td>1 hod/os</td><td>1 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>5</td><td>Seznámení s Maven</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
-<tr><td>5</td><td>První menší programy na rozběhání DeepLearning</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
-<tr><td>5</td><td>Objektová analýza</td><td>Přemysl Kouba</td><td>6 hod</td><td>...</td></tr>
+<tr><td>5-6</td><td>Seznámení s Maven</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
+<tr><td>5-6</td><td>První menší programy na rozběhání DeepLearning</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
+<tr><td>5-6</td><td>Objektová analýza</td><td>Přemysl Kouba</td><td>6 hod</td><td>...</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
    <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>51 hod</td></tr>
   </tbody>
