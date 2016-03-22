@@ -116,7 +116,7 @@ Specifikace je psána s ohledem na to, aby byla pochopitelná i pro čtenáře, 
 
 ### 1.4 Rozsah projektu
 
-Cíl projektu je rozšířit aplikaci _Guess the Number_o nové **algoritmy klasifikace předzpracovaného [EEG](#dodatek-a-slovn%C3%AD%C4%8Dek) signálu** (konkrétně se jedná o algoritmy obsažené v knihovně deeplearning4j.org), **testy a porovnání těchto algoritmů s již implementovanými algoritmy (např. vícevrstvý percepton (MLP))**. Nejedná se o kompletní vytvoření aplikace, ale pouze o rozšíření o nové klasifikační algoritmy.
+Cíl projektu je rozšířit aplikaci _Guess the Number_ o nové **algoritmy klasifikace předzpracovaného [EEG](#dodatek-a-slovn%C3%AD%C4%8Dek) signálu** (konkrétně se jedná o algoritmy obsažené v knihovně deeplearning4j.org), **testy a porovnání těchto algoritmů s již implementovanými algoritmy (např. vícevrstvý percepton (MLP))**. Nejedná se o kompletní vytvoření aplikace, ale pouze o rozšíření o nové klasifikační algoritmy.
 ### 1.5 Odkazy
 
 * http://fulltext.sblog.cz/2013/01/09/deep-learning-budoucnost-strojoveho-uceni/ - článek s úvodem do problematiky metod, které jsou obsaženy v projektu deep learning
