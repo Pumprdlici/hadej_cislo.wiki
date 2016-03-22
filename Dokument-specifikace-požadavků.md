@@ -205,7 +205,7 @@ K načítání online dat je využívána architektura server a protokol TCP.
 
 ### 5.1 Výkonnostní požadavky
 
-*Základní požadavky na efektivní kód - nepsat struktury, které by zbytečně zpomalovaly chod algoritmu.
+Základní požadavky na efektivní kód - nepsat struktury, které by zbytečně zpomalovaly chod algoritmu.
 
 ### 5.2 Bezpečnostní požadavky
 
@@ -224,8 +224,8 @@ Po naimplementování klasifikačních metod je nutné **otestovat spolehlivost 
 * 2 : Ověřit, který z algoritmů má vyšší procento úspěšnosti
 
 ## 6. Ostatní požadavky
-* názvy tříd, metod, atributů apod. stejně jako dokumentace Javadoc budou uvedeny v anglickém jazyce.
-* zapojení námi implementovaných tříd do existujícího systému, aby se nezměnila jeho funkčnost a ovladatelnost
+* Názvy tříd, metod, atributů apod. stejně jako dokumentace Javadoc budou uvedeny v anglickém jazyce.
+* Zapojení námi implementovaných tříd do existujícího systému, aby se nezměnila jeho funkčnost a ovladatelnost
 
 ## Dodatek A: Slovníček
 
