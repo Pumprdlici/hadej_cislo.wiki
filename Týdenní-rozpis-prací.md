@@ -10,6 +10,7 @@
     <tr><td>5. 3. 2016</td><td>1.1</td><td>Přidán již splněný rozpis na 3.týden</td><td>David Bohmann</td></tr>
     <tr><td>5. 3. 2016</td><td>1.2</td><td>Přidán rozpis na 4.týden, položka CELKEM</td><td>David Bohmann</td></tr>
     <tr><td>14. 3. 2016</td><td>1.3</td><td>Přidán rozpis na 5.týden, vyplněn čas za 4. týden</td><td>David Bohmann</td></tr>
+<tr><td>22. 3. 2016</td><td>1.4</td><td>Úkoly z 5. týdne nesplněny/splněny pouze částečně, na další týden zůstává rozpis stejný</td><td>David Bohmann</td></tr>
   </tbody>
 </table>
 ___
