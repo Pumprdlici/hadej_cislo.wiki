@@ -19,31 +19,34 @@ ___
 </br>
 <p><a href="#introduction">1. Úvod</a></p>
 <ul>
-<li><a href="#purpose">1.1 Účel systému</a></li>
-<li><a href="#vocabulary">1.2 Slovníček definic, pojmů a zkratek</a></li>
-<li><a href="#"></a></li>
+   <li><a href="#purpose">1.1  Účel systému</a></li>
+   <li><a href="#vocabulary">1.2  Slovníček definic, pojmů a zkratek</a></li>
+   <li><a href="#reference">1.3  Odkazy na další dokumenty</a></li>
 </ul>
 
-<p><a href="#"></a></p>
+<p><a href="#part2">2.  Kontext a architektura systému</a></p>
+</br>
 <ul>
-<li><a href="#"></a></li>
-<li><a href="#"></a></li>
-<li><a href="#"></a></li>
+   <li><a href="#context">2.1  Kontext systému</a></li>
+   <li><a href="#architecture">2.2  Architektura systému, přehled podsystémů</a></li>
+   <li><a href="#requirements">2.3  Zvolená technologie, programovací jazyk ad., důvody</a></li>
 </ul>
 
-<p><a href="#"></a></p>
-<p><a href="#"></a></p>
-<p><a href="#"></a></p>
+<p><a href="#input" >3.  Typy informací zpracovávané systémem</a></p>
+<p><a href="#design">4.  Návrh systému</a></p>
+<p><a href="#todo">5.  Přiřazení tříd programátorům</a></p>
 ___
-
+<!--                           beginning of part 1                             -->
 <h2 name=introduction>1. Úvod</h2>
 
 Tento dokument slouží ke znázornění návrhu systému a analýze jeho částí pro následnou implementaci. Postupně bude popsán účel systému, jeho kontext spolu s přehledem jednotlivých částí a odůvodněním volby jednotlivých technologií a co za data budou systémem zpracovány. Nakonec budou detailněji rozepsány jednotlivé části na úroveň samotných tříd a také rozpis, který programátor z týmu je bude řešit.
 
+<!--                             purpose                                -->
 <h3 name=purpose> 1. 1. Účel systému </h3>
 
 Účelem systému (resp. cíl projektu) je klasifikace **EEG** signálů z **offline dat**(soubory), či právě probíhajícího měření. Měření spočívá v zobrazovaní čísla v rozmezí 1 až 9 testované osobě. Osoba reaguje na vjem stimulem, ten je poté odeslán ke zpracování. Aplikace poté zpracuje vstupní data, ty vyhodnotí a určí skóre pro možná čísla. Číslo s nejvyšším skóre je pak s nejvyšší pravděpodobností to, které bylo osobou myšleno.
 
+<!--                                 vocabulary                                -->
 <h3 name=vocabulary> 1. 2. Slovníček definic, pojmů a zkratek</h3>
 Struktura slovníku je následující:
 <table>
@@ -54,16 +57,19 @@ Struktura slovníku je následující:
 <tr><td></td><td></td></tr>
 </table>
 
+<!--                                  reference                              -->
 <h3 name=reference> 1. 3. Odkazy na další dokumenty </h3>
 
+<!--                                  beginning of part2                          -->
 <h2 name=part2> 2. Kontext a architektura systému</h2>
 
+<!--                                  context                                  -->
 <h3 name=context> 2. 1. Kontext systému </h3>
 Na následujícím digramu je znázorněn kontext systému a jeho využití uživatelem.
 
-<img src="https://cloud.githubusercontent.com/assets/7311292/6747298/7165ff42-ced7-11e4-979d-bac99fb9cb41.png" alt="znázornění kontextu systému a jeho využití uživatelem" align=middle>
+<img src="https://cloud.githubusercontent.com/assets/7311292/6747298/7165ff42-ced7-11e4-979d-bac99fb9cb41.png" alt="obrázek - znázornění kontextu systému a jeho využití uživatelem" align=middle>
 
-<!-- Architecture -->
+<!--                                architecture                                  -->
 <h3 name=architecture> 2. 2. Architektura systému, přehled podsystémů</h3>
 
 Aktuální systém se obecně skládá z následujících částí:
@@ -79,11 +85,12 @@ Z **uživatelského rozhraní** se vyvolávají jednotlivé požadavky na činno
 
 Předmětem našeho projektu je pak část **uživatelského rozhraní** a práce se **třídami pro extrakci příznaku a klasifikaci**, tyto části jsou popsány v čási <a>Návrh systému</a>.
 
-### 2. 3. Zvolená technologie, programovací jazyk ad., důvody
+<!------------------                           requirements                   ------------>
+<h3 name=requirements> 2. 3. Zvolená technologie, programovací jazyk ad., důvody</h3>
 
 Systém je dle požadavků specifikace vyvíjen pro 64-bit operační systém Windows 7(a novější), v programovacím jazyce Java s JDK či JRE 1.8. Další podmínkou pro běh aplikace je nainstalovaný Apache Maven Project.
 
-## 3. Typy informací zpracovávané systémem
+<h2 name=input> 3. Typy informací zpracovávané systémem</h2>
 Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 
 * konfigurační soubory tříd a knihoven na extrakci příznaku a klasifikaci ve formátu _XML_
@@ -92,8 +99,8 @@ Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 
 Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **trénováním klasifikačních algoritmů**(typicky mají koncovku <i>.txt</i> či <i>.classifier</i>).
 
-## 4. Návrh systému
+<h2 name=design> 4. Návrh systému</h2>
 
 ### 4.1. 
 
-## 5. Přiřazení tříd programátorům
+<h2 name=todo> 5. Přiřazení tříd programátorům</h2>
