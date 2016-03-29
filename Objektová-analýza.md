@@ -9,7 +9,7 @@ ___
 * Člen - Miroslav Havlíček, E-mail: mirha2009@seznam.cz
 * Člen - Přemysl Kouba, E-mail: kouba.prem@gmail.com
 ___
-## ## Obsah
+## Obsah
 ___
 ## 1. Úvod
 ### 1. 1. Účel systému
