@@ -39,7 +39,6 @@ ___
    <li><a href="#DBA"> 4.2  Deep belief Networks</a></li>
    <li><a href="#SDA"> 4.3  Stacked Denoising Autoencoders</a></li>
    <li><a href="#main"> 4.4  Main Frame</a></li>
-   <li><a href="#select"> 4.5  Classification Selector</a></li>
 </ul>
 <p><a href="#todo">5.  Přiřazení tříd programátorům</a></p>
 ___
@@ -127,8 +126,6 @@ Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **tréno
 <h3 name=SDA> 4.3  Stacked Denoising Autoencoders</h3>
 
 <h3 name=main> 4.4  Main Frame</h3>
-
-<h3 name=select> 4.5  ClassificationSelector </h3>
 
 <h2 name=todo> 5.  Přiřazení tříd programátorům</h2>
 <table>
