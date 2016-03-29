@@ -6,9 +6,9 @@ ___
 
 **Členové:**
 <table>
-<td>* Vedoucí - David Bohmann, E-mail: bohmannd@gmail.com</td>
-* Člen - Miroslav Havlíček, E-mail: mirha2009@seznam.cz
-* Člen - Přemysl Kouba, E-mail: kouba.prem@gmail.com
+<td>* Vedoucí - David Bohmann, <a href="mailto:bohmannd@hmail.com">E-mail</a></td>
+<td>* Člen - Miroslav Havlíček, E-mail: mirha2009@seznam.cz</td>
+<td>* Člen - Přemysl Kouba, E-mail: kouba.prem@gmail.com</td>
 </table>
 ___
 
