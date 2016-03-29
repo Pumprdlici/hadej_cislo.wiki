@@ -34,6 +34,13 @@ ___
 
 <p><a href="#input" >3.  Typy informací zpracovávané systémem</a></p>
 <p><a href="#design">4.  Návrh systému</a></p>
+<ul>
+   <li><a href="#classes"> 4.1  Přehled tříd</a></li>
+   <li><a href="#DBA"> 4.2  Deep belief Networks</a></li>
+   <li><a href="#SDA"> 4.3  Stacked Denoising Autoencoders</a></li>
+   <li><a href="#main"> 4.4  Main Frame</a></li>
+   <li><a href="#select"> 4.5  Classification Selector</a></li>
+</ul>
 <p><a href="#todo">5.  Přiřazení tříd programátorům</a></p>
 ___
 <!--                           beginning of part 1                             -->
@@ -101,6 +108,31 @@ Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **tréno
 
 <h2 name=design> 4. Návrh systému</h2>
 
-### 4.1. 
+<h3 name=classes> 4.1 Přehled tříd</h3> 
 
-<h2 name=todo> 5. Přiřazení tříd programátorům</h2>
+<b>Balík <i>icp.application.classification</i>:</b>
+
+* Deep belief Networks
+
+* Stacked Denoising Autoencoders
+
+<b>Balík <i>icp.online.gui</i>:</b>
+
+* MainFrame
+
+* ClassificationSelector
+
+<h3 name=DBN> 4.2  Deep belief Networks </h3>
+
+<h3 name=SDA> 4.3  Stacked Denoising Autoencoders</h3>
+
+<h3 name=main> 4.4  Main Frame</h3>
+
+<h3 name=select> 4.5  ClassificationSelector </h3>
+
+<h2 name=todo> 5.  Přiřazení tříd programátorům</h2>
+<table>
+
+<tr><td>Deep belief Networks</td><td>David Bohmann</td></tr>
+<tr><td>Stacked Denoising Autoencoders</td><td>Přemysl Kouba</td></tr>
+</table>
