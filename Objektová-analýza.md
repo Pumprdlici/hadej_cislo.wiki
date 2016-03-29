@@ -33,16 +33,16 @@ Struktura slovníku je následující:
 <tr><td>zkratka/výraz</td><td>vysvětlení</td></tr>
 <tr></tr>
 <tr><td><b>EEG</b></td><td>"Electroencephalography" - proces měření elektrické aktivity na povrchu hlavy.</td></tr>
-<tr><td><b>offline data<b></td><td> - data z již proběhlých měření dostupná v laboratoři</td></tr>
+<tr><td><b>offline data<b></td><td> -  data z již proběhlých měření dostupná v laboratoři</td></tr>
 <tr><td></td><td></td></tr>
 </table>
-### 2. Kontext a architektura systému
-edující :
 
 ### 1. 3. Odkazy na další dokumenty 
 
-### 2. 1. Kontext systému
+### 2. Kontext a architektura systému
 
+### 2. 1. Kontext systému
+<img src="https://cloud.githubusercontent.com/assets/7311292/6747298/7165ff42-ced7-11e4-979d-bac99fb9cb41.png" alt="znázornění kontextu systému a jeho využití uživatelem" align=middle>
 ### 2. 2. Architektura systému, přehled podsystémů
 
 ### 2. 3. Zvolená technologie, programovací jazyk ad., důvody
