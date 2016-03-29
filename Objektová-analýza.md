@@ -25,13 +25,14 @@ Tento dokument slouží ke znázornění návrhu systému a analýze jeho část
 
 ### 1. 1. Účel systému
 
-Účelem systému (resp. cíl projektu) je klasifikace EEG signálů z offline dat(soubory), či právě probíhajícího měření. Měření spočívá v zobrazovaní čísla v rozmezí 1 až 9 testované osobě. Osoba reaguje na vjem stimulem, ten je poté odeslán ke zpracování. Aplikace poté zpracuje vstupní data, ty vyhodnotí a určí skóre pro možná čísla. Číslo s nejvyšším skóre je pak s nejvyšší pravděpodobností to, které bylo osobou myšleno.
+Účelem systému (resp. cíl projektu) je klasifikace **EEG** signálů z **offline dat**(soubory), či právě probíhajícího měření. Měření spočívá v zobrazovaní čísla v rozmezí 1 až 9 testované osobě. Osoba reaguje na vjem stimulem, ten je poté odeslán ke zpracování. Aplikace poté zpracuje vstupní data, ty vyhodnotí a určí skóre pro možná čísla. Číslo s nejvyšším skóre je pak s nejvyšší pravděpodobností to, které bylo osobou myšleno.
 
 ### 1. 2. Slovníček definic, pojmů a zkratek
 Struktura slovníku je následující:
 <table>
-<tr><td>Zkratka/výraz</td><td>vysvětlení</td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>zkratka/výraz</td><td>vysvětlení</td></tr>
+<tr></tr>
+<tr><td>**EEG**</td><td>"Electroencephalography" - proces měření elektrické aktivity na povrchu hlavy.</td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
