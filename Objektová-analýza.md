@@ -32,7 +32,7 @@ Struktura slovníku je následující:
 <table>
 <tr><td>zkratka/výraz</td><td>vysvětlení</td></tr>
 <tr></tr>
-<tr><td>**EEG**</td><td>"Electroencephalography" - proces měření elektrické aktivity na povrchu hlavy.</td></tr>
+<tr><td><b>EEG</b></td><td>"Electroencephalography" - proces měření elektrické aktivity na povrchu hlavy.</td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
