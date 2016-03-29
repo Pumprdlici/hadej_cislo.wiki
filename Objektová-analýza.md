@@ -16,14 +16,16 @@ ___
 ___
 
 ## Obsah
-<ol>
-   <li>Úvod
-</ol>
+
 ___
 
 ## 1. Úvod
 
+Tento dokument slouží ke znázornění návrhu systému a analýze jeho částí pro následnou implementaci. Postupně bude popsán účel systému, jeho kontext spolu s přehledem jednotlivých částí a odůvodněním volby jednotlivých technologií a co za data budou systémem zpracovány. Nakonec budou detailněji rozepsány jednotlivé části na úroveň samotných tříd a také rozpis, který programátor z týmu je bude řešit.
+
 ### 1. 1. Účel systému
+
+Účelem systému (resp. cíl projektu) je klasifikace EEG signálů z offline dat(soubory), či právě probíhajícího měření. Měření spočívá v zobrazovaní čísla v rozmezí 1 až 9 testované osobě. Osoba reaguje na vjem stimulem, ten je poté odeslán ke zpracování. Aplikace poté zpracuje vstupní data, ty vyhodnotí a určí skóre pro možná čísla. Číslo s nejvyšším skóre je pak s nejvyšší pravděpodobností to, které bylo osobou myšleno.
 
 ### 1. 2. Slovníček definic, pojmů a zkratek
 
