@@ -1,11 +1,11 @@
-<h1 name=nadpis> Objektový návrh aplikace </h1>
+<h1 name=title> Objektový návrh aplikace </h1>
 ___
 **Projekt:** Integrace a testování klasifikačních metod pro deep learning
 
 **Tým:** Pumprdlíci
 
 **Členové:**
-<table>
+<table name=team>
 <tr><td>Vedoucí - David Bohmann, <a href="mailto:bohmannd@gmail.com?subject=Guess the number">E-mail: bohmannd@gmail.com</a></td></tr>
 
 <tr><td>Člen - Miroslav Havlíček, <a href="mailto:mirha2009@seznam.cz?subject=Guess the number">E-mail: mirha2009@seznam.cz</a></td></tr>
@@ -15,19 +15,36 @@ ___
 </table>
 ___
 
-## Obsah
+<h2 name=toc> Obsah </h2>
+</br>
+<p><a href="#introduction">1. Úvod</a></p>
+<ul>
+<li><a href="#purpose">1.1 Účel systému</a></li>
+<li><a href="#vocabulary">1.2 Slovníček definic, pojmů a zkratek</a></li>
+<li><a href="#"></a></li>
+</ul>
 
+<p><a href="#"></a></p>
+<ul>
+<li><a href="#"></a></li>
+<li><a href="#"></a></li>
+<li><a href="#"></a></li>
+</ul>
+
+<p><a href="#"></a></p>
+<p><a href="#"></a></p>
+<p><a href="#"></a></p>
 ___
 
-## 1. Úvod
+<h2 name=introduction>1. Úvod</h2>
 
 Tento dokument slouží ke znázornění návrhu systému a analýze jeho částí pro následnou implementaci. Postupně bude popsán účel systému, jeho kontext spolu s přehledem jednotlivých částí a odůvodněním volby jednotlivých technologií a co za data budou systémem zpracovány. Nakonec budou detailněji rozepsány jednotlivé části na úroveň samotných tříd a také rozpis, který programátor z týmu je bude řešit.
 
-### 1. 1. Účel systému
+<h3 name=purpose> 1. 1. Účel systému </h3>
 
 Účelem systému (resp. cíl projektu) je klasifikace **EEG** signálů z **offline dat**(soubory), či právě probíhajícího měření. Měření spočívá v zobrazovaní čísla v rozmezí 1 až 9 testované osobě. Osoba reaguje na vjem stimulem, ten je poté odeslán ke zpracování. Aplikace poté zpracuje vstupní data, ty vyhodnotí a určí skóre pro možná čísla. Číslo s nejvyšším skóre je pak s nejvyšší pravděpodobností to, které bylo osobou myšleno.
 
-### 1. 2. Slovníček definic, pojmů a zkratek
+<h3 name=vocabulary> 1. 2. Slovníček definic, pojmů a zkratek</h3>
 Struktura slovníku je následující:
 <table>
 <tr><td>zkratka/výraz</td><td>vysvětlení</td></tr>
@@ -37,16 +54,17 @@ Struktura slovníku je následující:
 <tr><td></td><td></td></tr>
 </table>
 
-### 1. 3. Odkazy na další dokumenty 
+<h3 name=reference> 1. 3. Odkazy na další dokumenty </h3>
 
-### 2. Kontext a architektura systému
+<h2 name=part2> 2. Kontext a architektura systému</h2>
 
-### 2. 1. Kontext systému
+<h3 name=context> 2. 1. Kontext systému </h3>
 Na následujícím digramu je znázorněn kontext systému a jeho využití uživatelem.
 
 <img src="https://cloud.githubusercontent.com/assets/7311292/6747298/7165ff42-ced7-11e4-979d-bac99fb9cb41.png" alt="znázornění kontextu systému a jeho využití uživatelem" align=middle>
 
-### 2. 2. Architektura systému, přehled podsystémů
+<!-- Architecture -->
+<h3 name=architecture> 2. 2. Architektura systému, přehled podsystémů</h3>
 
 Aktuální systém se obecně skládá z následujících částí:
 
