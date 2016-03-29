@@ -1,7 +1,9 @@
-# Objektový návhr aplikace
+# Objektový návrh aplikace
 ___
 **Projekt:** Integrace a testování klasifikačních metod pro deep learning
+
 **Tým:** Pumprdlíci
+
 **Členové:**
 * Vedoucí - David Bohmann, E-mail: bohmannd@gmail.com
 * Člen - Miroslav Havlíček, E-mail: mirha2009@seznam.cz
