@@ -107,6 +107,8 @@ Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **tréno
 
 <h2 name=design> 4. Návrh systému</h2>
 
+<p>Systém vyvíjený v rámci tohoto projektu přídá třídy pro <b>klasifikaci vektorů příznaků</b>. Úprava stávající aplikace proběhne v balíku <b><i>icp.application.classification</b></i>, kam budou přidány výše zmíněné třídy - ty budou sloužit jako samostatné moduly, nemělo by tedy být nutné provádět úpravy na již implementovaných třídách. Uživatelské rozhraní(MainFrame z balíku <b><i>icp.online.gui</b></i>) bude rozšířeno o možnosti použití těchto tříd. </p>
+
 <h3 name=classes> 4.1 Přehled tříd</h3> 
 
 <b>Balík <i>icp.application.classification</i>:</b>
@@ -128,8 +130,10 @@ Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **tréno
 <h3 name=main> 4.4  Main Frame</h3>
 
 <h2 name=todo> 5.  Přiřazení tříd programátorům</h2>
+<p>V tabulce je rozepsáno která třída byla přidělena které osobě v týmu</p>
 <table>
-
+<tr><td><b><i>Třída</i></b></td><td><b><i>Programátor</i></b></td></tr>
 <tr><td>Deep belief Networks</td><td>David Bohmann</td></tr>
+<tr><td>Main Frame</td><td>Miroslav Havlíček</td></tr>
 <tr><td>Stacked Denoising Autoencoders</td><td>Přemysl Kouba</td></tr>
 </table>
