@@ -5,10 +5,11 @@ ___
 **Tým:** Pumprdlíci
 
 **Členové:**
-* Vedoucí - David Bohmann, E-mail: bohmannd@gmail.com
+<table>
+<td>* Vedoucí - David Bohmann, E-mail: bohmannd@gmail.com</td>
 * Člen - Miroslav Havlíček, E-mail: mirha2009@seznam.cz
 * Člen - Přemysl Kouba, E-mail: kouba.prem@gmail.com
-
+</table>
 ___
 
 ## Obsah
