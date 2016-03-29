@@ -6,7 +6,7 @@ ___
 
 **Členové:**
 <table>
-<tr>Vedoucí - David Bohmann, <a href="mailto:bohmannd@gmail.com">E-mail: bohmannd@gmail.com</a></tr>
+<tr><td>Vedoucí - David Bohmann, <a href="mailto:bohmannd@gmail.com">E-mail: bohmannd@gmail.com</a></td></tr>
 
 <tr>Člen - Miroslav Havlíček, <a href="mailto:mirha2009@seznam.cz">E-mail: mirha2009@seznam.cz</a></tr>
 
