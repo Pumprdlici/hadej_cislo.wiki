@@ -8,9 +8,9 @@ ___
 <table>
 <tr><td>Vedoucí - David Bohmann, <a href="mailto:bohmannd@gmail.com">E-mail: bohmannd@gmail.com</a></td></tr>
 
-<tr>Člen - Miroslav Havlíček, <a href="mailto:mirha2009@seznam.cz">E-mail: mirha2009@seznam.cz</a></tr>
+<tr><td>Člen - Miroslav Havlíček, <a href="mailto:mirha2009@seznam.cz">E-mail: mirha2009@seznam.cz</a></td></tr>
 
-<tr>Člen - Přemysl Kouba, <a href="mailto:kouba.prem@gmail.com">E-mail: kouba.prem@gmail.con</a></tr>
+<tr><td>Člen - Přemysl Kouba, <a href="mailto:kouba.prem@gmail.com">E-mail: kouba.prem@gmail.con</a></td></tr>
 
 </table>
 ___
