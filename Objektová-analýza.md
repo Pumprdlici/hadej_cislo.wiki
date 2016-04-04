@@ -65,6 +65,8 @@ Struktura slovníku je následující:
 
 <!--                                  reference                              -->
 <h3 name=reference> 1. 3. Odkazy na další dokumenty </h3>
+https://github.com/Pumprdlici/hadej_cislo/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF - dokument specifikace požadavků
+https://github.com/NEUROINFORMATICS-GROUP-FAV-KIV-ZCU/guess_the_number - github původního projektu, který je rozšířován
 
 <!--                                  beginning of part2                          -->
 <h2 name=part2> 2. Kontext a architektura systému</h2>
