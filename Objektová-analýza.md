@@ -48,9 +48,9 @@ ___
 <!--                             purpose                                -->
 <h3 name=purpose> 1. 1. Účel systému </h3>
 
-Účelem systému je rozšíření aplikace Guess the Number, což je software vyhodnocující data z měření EEG signálu. Aplikace pracuje buď s online daty, kdy je testovaný subjekt uzavřen do zvukotěsné komory a pomocí příslušných přístrojů se snímá jeho mozková aktivita, zatímco se na obrazovce před ním zobrazuje sekvence čísel v rozsahu 1-9 či v offline režimu, kdy se aplikaci předají soubory ve formátu Brain Vision, ve kterých jsou uloženy data z měření. Aplikace je nasazena v prostředí katedry KIV na ZČU. 
+<p>Účelem systému je rozšíření aplikace Guess the Number, což je software vyhodnocující data z měření EEG signálu. Aplikace pracuje buď s online daty, kdy je testovaný subjekt uzavřen do zvukotěsné komory a pomocí příslušných přístrojů se snímá jeho mozková aktivita, zatímco se na obrazovce před ním zobrazuje sekvence čísel v rozsahu 1-9 či v offline režimu, kdy se aplikaci předají soubory ve formátu Brain Vision, ve kterých jsou uloženy data z měření. Aplikace je nasazena v prostředí katedry KIV na ZČU. </p>
 </br>
-Na následujících stránkách bude popsán účel s přehledem částí rozšíření. Dále zde bude popsána použitá technologie a která data budou zpracována. Na konci je pak přiřazení tříd programátorům.
+<p>Na následujících stránkách bude popsán účel s přehledem částí rozšíření. Dále zde bude popsána použitá technologie a která data budou zpracována. Na konci je pak přiřazení tříd programátorům.</p>
 
 <!--                                 vocabulary                                -->
 <h3 name=vocabulary> 1. 2. Slovníček definic, pojmů a zkratek</h3>
