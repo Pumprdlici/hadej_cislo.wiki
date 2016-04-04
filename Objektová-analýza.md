@@ -34,12 +34,6 @@ ___
 
 <p><a href="#input" >3.  Typy informací zpracovávané systémem</a></p>
 <p><a href="#design">4.  Návrh systému</a></p>
-<ul>
-   <li><a href="#classes"> 4.1  Přehled tříd</a></li>
-   <li><a href="#DBA"> 4.2  Deep belief Networks</a></li>
-   <li><a href="#SDA"> 4.3  Stacked Denoising Autoencoders</a></li>
-   <li><a href="#main"> 4.4  Main Frame</a></li>
-</ul>
 <p><a href="#todo">5.  Přiřazení tříd programátorům</a></p>
 ___
 <!--                           beginning of part 1                             -->
@@ -111,26 +105,6 @@ Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **tréno
 <h2 name=design> 4. Návrh systému</h2>
 
 <p>Systém vyvíjený v rámci tohoto projektu přídá třídy pro <b>klasifikaci vektorů příznaků</b>. Úprava stávající aplikace proběhne v balíku <b><i>icp.application.classification</b></i>, kam budou přidány výše zmíněné třídy - ty budou sloužit jako samostatné moduly, nemělo by tedy být nutné provádět úpravy na již implementovaných třídách. Uživatelské rozhraní(MainFrame z balíku <b><i>icp.online.gui</b></i>) bude rozšířeno o možnosti použití těchto tříd. </p>
-
-<h3 name=classes> 4.1 Přehled tříd</h3> 
-
-<b>Balík <i>icp.application.classification</i>:</b>
-
-* Deep belief Networks
-
-* Stacked Denoising Autoencoders
-
-<b>Balík <i>icp.online.gui</i>:</b>
-
-* MainFrame
-
-* ClassificationSelector
-
-<h3 name=DBN> 4.2  Deep belief Networks </h3>
-
-<h3 name=SDA> 4.3  Stacked Denoising Autoencoders</h3>
-
-<h3 name=main> 4.4  Main Frame</h3>
 
 <h2 name=todo> 5.  Přiřazení tříd programátorům</h2>
 <p>V tabulce je rozepsáno která třída byla přidělena které osobě v týmu</p>
