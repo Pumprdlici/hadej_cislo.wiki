@@ -44,15 +44,13 @@ ___
 ___
 <!--                           beginning of part 1                             -->
 <h2 name=introduction>1. Úvod</h2>
- 
-Tento dokument slouží ke znázornění návrhu rozšíření aplikace Guess the Number, což je software vyhodnocující data z měření EEG signálu. Aplikace pracuje buď s online daty, kdy je testovaný subjekt uzavřen do zvukotěsné komory a pomocí příslušných přístrojů se snímá jeho mozková aktivita, zatímco se na obrazovce před ním zobrazuje sekvence čísel v rozsahu 1-9 či v offline režimu, kdy se aplikaci předají soubory ve formátu Brain Vision, ve kterých jsou uloženy data z měření. Aplikace je nasazena v prostředí katedry KIV na ZČU. 
-</br>
-Na následujících stránkách bude popsán účel s přehledem částí rozšíření. Dále zde bude popsána použitá technologie a která data budou zpracována. Na konci je pak přiřazení tříd programátorům.
 
 <!--                             purpose                                -->
 <h3 name=purpose> 1. 1. Účel systému </h3>
 
-Účelem systému (resp. cíl projektu) je klasifikace **EEG** signálů z **offline dat**(soubory), či právě probíhajícího měření. Měření spočívá v zobrazovaní čísla v rozmezí 1 až 9 testované osobě. Osoba reaguje na vjem stimulem, ten je poté odeslán ke zpracování. Aplikace poté zpracuje vstupní data, ty vyhodnotí a určí skóre pro možná čísla. Číslo s nejvyšším skóre je pak s nejvyšší pravděpodobností to, které bylo osobou myšleno.
+Účelem systému je rozšíření aplikace Guess the Number, což je software vyhodnocující data z měření EEG signálu. Aplikace pracuje buď s online daty, kdy je testovaný subjekt uzavřen do zvukotěsné komory a pomocí příslušných přístrojů se snímá jeho mozková aktivita, zatímco se na obrazovce před ním zobrazuje sekvence čísel v rozsahu 1-9 či v offline režimu, kdy se aplikaci předají soubory ve formátu Brain Vision, ve kterých jsou uloženy data z měření. Aplikace je nasazena v prostředí katedry KIV na ZČU. 
+</br>
+Na následujících stránkách bude popsán účel s přehledem částí rozšíření. Dále zde bude popsána použitá technologie a která data budou zpracována. Na konci je pak přiřazení tříd programátorům.
 
 <!--                                 vocabulary                                -->
 <h3 name=vocabulary> 1. 2. Slovníček definic, pojmů a zkratek</h3>
