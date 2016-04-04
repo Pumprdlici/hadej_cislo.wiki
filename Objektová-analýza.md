@@ -59,7 +59,7 @@ Struktura slovníku je následující:
 <tr><td>zkratka/výraz</td><td>vysvětlení</td></tr>
 <tr></tr>
 <tr><td><b>EEG</b></td><td>"Electroencephalography" - proces měření elektrické aktivity na povrchu hlavy.</td></tr>
-<tr><td><b>offline data<b></td><td> -  data z již proběhlých měření dostupná v laboratoři</td></tr>
+<tr><td><b>offline režim<b></td><td> - aplikace používá data z již proběhlých měření, která jsou dostupná v laboratoři</td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
