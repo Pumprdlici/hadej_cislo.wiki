@@ -44,8 +44,10 @@ ___
 ___
 <!--                           beginning of part 1                             -->
 <h2 name=introduction>1. Úvod</h2>
-
-Tento dokument slouží ke znázornění návrhu systému a analýze jeho částí pro následnou implementaci. Postupně bude popsán účel systému, jeho kontext spolu s přehledem jednotlivých částí a odůvodněním volby jednotlivých technologií a co za data budou systémem zpracovány. Nakonec budou detailněji rozepsány jednotlivé části na úroveň samotných tříd a také rozpis, který programátor z týmu je bude řešit.
+ 
+Tento dokument slouží ke znázornění návrhu rozšíření aplikace Guess the Number, což je software vyhodnocující data z měření EEG signálu. Aplikace pracuje buď s online daty, kdy je testovaný subjekt uzavřen do zvukotěsné komory a pomocí příslušných přístrojů se snímá jeho mozková aktivita, zatímco se na obrazovce před ním zobrazuje sekvence čísel v rozsahu 1-9 či v offline režimu, kdy se aplikaci předají soubory ve formátu Brain Vision, ve kterých jsou uloženy data z měření. Aplikace je nasazena v prostředí katedry KIV na ZČU. 
+</br>
+Na následujících stránkách bude popsán účel s přehledem částí rozšíření. Dále zde bude popsána použitá technologie a která data budou zpracována. Na konci je pak přiřazení tříd programátorům.
 
 <!--                             purpose                                -->
 <h3 name=purpose> 1. 1. Účel systému </h3>
