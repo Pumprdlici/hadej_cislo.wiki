@@ -96,13 +96,13 @@ Systém je dle požadavků specifikace vyvíjen pro 64-bit operační systém Wi
 Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 
 * konfigurační soubory tříd a knihoven na extrakci příznaku a klasifikaci ve formátu _XML_
-</br>
+<br>
 <a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/configs">Složka se soubory .xml</a>
 * soubory s naměřenými daty (pro offline testování aplikace) označené koncovkami _.avg_, _.vhdr_ a _.vmrk_
-</br>
+<br>
 <a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/data/numbers">Složka ve které jsou podsložky obsahující naměřená data</a>
 * soubor s daty pro trénování klasifikačních algoritmů - _.txt_
-</br>
+<br>
 <a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/data/tagged_training_data">Složka obsahující data pro trénování klasifikačních algoritmů</a>
 
 Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **trénováním klasifikačních algoritmů**(typicky mají koncovku <i>.txt</i> či <i>.classifier</i>).
