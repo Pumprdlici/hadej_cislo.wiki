@@ -108,17 +108,16 @@ Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **trénováním klasifikačních algoritmů**(typicky mají koncovku <i>.txt</i> či <i>.classifier</i>).
 
 Soubor s výstupem klasifikačního algoritmu Multilayer perceptron :
-`code`
-<code>
-MatchingPursuitFeatureExtraction
-<br>256
-<br>4
-<br>300
-<br>MLPClassifier
-<br>192
-<br>8
-<br>1
-</code>
+
+<code>MatchingPursuitFeatureExtraction</code>
+<code>256</code>
+<code>4</code>
+<code>300</code>
+<code>MLPClassifier</code>
+<code>192</code>
+<code>8</code>
+<code>1</code>
+
 
 <h2 name=design> 4. Návrh systému</h2>
 
