@@ -109,9 +109,9 @@ Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **tréno
 
 Soubor s výstupem klasifikačního algoritmu Multilayer perceptron :
 `
-MatchingPursuitFeatureExtraction
-256
-4
+<p>MatchingPursuitFeatureExtraction</p>
+256\n
+<br>4
 300
 MLPClassifier
 192
