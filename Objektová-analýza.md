@@ -97,13 +97,13 @@ Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 
 * konfigurační soubory tříd a knihoven na extrakci příznaku a klasifikaci ve formátu _XML_
 <br>
-<a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/configs">Složka se soubory .xml</a>
+<a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/configs">Kořenový adresář s podadresáři ve kterých jsou .xml soubory</a>
 * soubory s naměřenými daty (pro offline testování aplikace) označené koncovkami _.avg_, _.vhdr_ a _.vmrk_
 <br>
 <a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/data/numbers">Složka ve které jsou podsložky obsahující naměřená data</a>
 * soubor s daty pro trénování klasifikačních algoritmů - _.txt_
 <br>
-<a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/data/tagged_training_data">Složka obsahující data pro trénování klasifikačních algoritmů</a>
+<a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/data/tagged_training_data">Složka obsahující podsložky s daty pro trénování klasifikačních algoritmů</a>
 
 Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **trénováním klasifikačních algoritmů**(typicky mají koncovku <i>.txt</i> či <i>.classifier</i>).
 
