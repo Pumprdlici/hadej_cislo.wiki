@@ -107,6 +107,18 @@ Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 
 Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **trénováním klasifikačních algoritmů**(typicky mají koncovku <i>.txt</i> či <i>.classifier</i>).
 
+Soubor s výstupem klasifikačního algoritmu Multilayer perceptron :
+`
+MatchingPursuitFeatureExtraction
+256
+4
+300
+MLPClassifier
+192
+8
+1
+`
+
 <h2 name=design> 4. Návrh systému</h2>
 
 <p>Systém vyvíjený v rámci tohoto projektu přídá třídy pro <b>klasifikaci vektorů příznaků</b>. Úprava stávající aplikace proběhne v balíku <b><i>icp.application.classification</b></i>, kam budou přidány výše zmíněné třídy - ty budou sloužit jako samostatné moduly, nemělo by tedy být nutné provádět úpravy na již implementovaných třídách. Uživatelské rozhraní(MainFrame z balíku <b><i>icp.online.gui</b></i>) bude rozšířeno o možnosti použití těchto tříd. </p>
