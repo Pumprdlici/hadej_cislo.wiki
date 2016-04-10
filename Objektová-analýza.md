@@ -34,7 +34,6 @@ ___
 
 <p><a href="#input" >3.  Typy informací zpracovávané systémem</a></p>
 <p><a href="#design">4.  Návrh systému</a></p>
-<p><a href="#todo">5.  Přiřazení tříd programátorům</a></p>
 ___
 <!--                           beginning of part 1                             -->
 <h2 name=introduction>1. Úvod</h2>
@@ -75,7 +74,7 @@ Na následujícím digramu je znázorněn kontext systému a jeho využití uži
 <!--                                architecture                                  -->
 <h3 name=architecture> 2. 2. Architektura systému, přehled podsystémů</h3>
 
-Aktuální systém se obecně skládá z následujících částí:
+Aktuální systém je třívrstvý a obecně se skládá z následujících částí:
 
 * Uživatelské rozhraní programu
 * Komunikační rozhraní pro vstup dat (TCP protokol)
@@ -86,7 +85,7 @@ Aktuální systém se obecně skládá z následujících částí:
 
 Z **uživatelského rozhraní** se vyvolávají jednotlivé požadavky na činnost systému, což typicky bývá výběr zdroje dat, který může být obsloužen **komunikačním rozhraním**. Přijatá data jsou poté **zpracována** a signál rozdělen na jednotlivé <b>epochy</b>, které se předávají třídám pro **extrakci příznaku a klasifikaci** (algoritmy pro klasifikaci také vyžadují vytvoření **trénovacích dat**). Výsledky klasifikace jsou vráceny na uživatelské rozhraní. Část pro **trénování algoritmů** lze spouštět mimo hlavní část programu, přičemž využívá již vytvořených **vstupních souborů pro trénování**, které aplikuje na algoritmy obsažené v části s třídami klasifikace.
 
-Předmětem našeho projektu je pak část **uživatelského rozhraní** a práce se **třídami pro extrakci příznaku a klasifikaci**, tyto části jsou popsány v čási <a>Návrh systému</a>.
+Předmětem našeho projektu je pak část **uživatelského rozhraní** a práce se **třídami pro klasifikaci**, tyto části jsou popsány v části <a>Návrh systému</a>.
 
 <!------------------                           requirements                   ------------>
 <h3 name=requirements> 2. 3. Zvolená technologie, programovací jazyk ad., důvody</h3>
@@ -97,20 +96,14 @@ Systém je dle požadavků specifikace vyvíjen pro 64-bit operační systém Wi
 Systém pracuje s několika typy vstupních souborů. Konkrétně se jedná o:
 
 * konfigurační soubory tříd a knihoven na extrakci příznaku a klasifikaci ve formátu _XML_
+<a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/configs">Složka se soubory .xml</a>
 * soubory s naměřenými daty (pro offline testování aplikace) označené koncovkami _.avg_, _.vhdr_ a _.vmrk_
-* soubor s daty pro trénování klasifikačních algoritmů - _set2_
+<a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/data/numbers">Složka ve které jsou podsložky obsahující naměřená data</a>
+* soubor s daty pro trénování klasifikačních algoritmů - _.txt_
+<a href="https://github.com/Pumprdlici/hadej_cislo/tree/converting-to-maven01/data/tagged_training_data">Složka obsahující data pro trénování klasifikačních algoritmů</a>
 
 Výstupními daty jsou pak **logy aplikace** a soubory, které vzniknou **trénováním klasifikačních algoritmů**(typicky mají koncovku <i>.txt</i> či <i>.classifier</i>).
 
 <h2 name=design> 4. Návrh systému</h2>
 
 <p>Systém vyvíjený v rámci tohoto projektu přídá třídy pro <b>klasifikaci vektorů příznaků</b>. Úprava stávající aplikace proběhne v balíku <b><i>icp.application.classification</b></i>, kam budou přidány výše zmíněné třídy - ty budou sloužit jako samostatné moduly, nemělo by tedy být nutné provádět úpravy na již implementovaných třídách. Uživatelské rozhraní(MainFrame z balíku <b><i>icp.online.gui</b></i>) bude rozšířeno o možnosti použití těchto tříd. </p>
-
-<h2 name=todo> 5.  Přiřazení tříd programátorům</h2>
-<p>V tabulce je rozepsáno která třída byla přidělena které osobě v týmu</p>
-<table>
-<tr><td><b><i>Třída</i></b></td><td><b><i>Programátor</i></b></td></tr>
-<tr><td>Deep belief Networks</td><td>David Bohmann</td></tr>
-<tr><td>Main Frame</td><td>Miroslav Havlíček</td></tr>
-<tr><td>Stacked Denoising Autoencoders</td><td>Přemysl Kouba</td></tr>
-</table>
