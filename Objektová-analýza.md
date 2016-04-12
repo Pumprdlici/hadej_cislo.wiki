@@ -69,7 +69,7 @@ Struktura slovníku je následující:
 <h3 name=context> 2. 1. Kontext systému </h3>
 Na následujícím digramu je znázorněn kontext systému a jeho využití uživatelem.
 
-<img src="https://drive.google.com/file/d/0B1m5QI5mrm6OSmE0QjNwMTlUTVE" alt="obrázek - znázornění kontextu systému a jeho využití uživatelem" align=middle>
+<img src="https://cloud.githubusercontent.com/assets/14957591/14473594/271fcec2-00f9-11e6-8180-0f0b17c28274.jpg" alt="obrázek - znázornění kontextu systému a jeho využití uživatelem" align=middle>
 
 <!--                                architecture                                  -->
 <h3 name=architecture> 2. 2. Architektura systému, přehled podsystémů</h3>
