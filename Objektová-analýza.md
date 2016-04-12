@@ -69,7 +69,7 @@ Struktura slovníku je následující:
 <h3 name=context> 2. 1. Kontext systému </h3>
 Na následujícím digramu je znázorněn kontext systému a jeho využití uživatelem.
 
-<img src="https://cloud.githubusercontent.com/assets/14957591/14473594/271fcec2-00f9-11e6-8180-0f0b17c28274.jpg" alt="obrázek - znázornění kontextu systému a jeho využití uživatelem" align=middle>
+<img src="https://cloud.githubusercontent.com/assets/14957591/14473586/2234b6ac-00f9-11e6-882d-b643feedf51a.jpg" align=middle>
 
 <!--                                architecture                                  -->
 <h3 name=architecture> 2. 2. Architektura systému, přehled podsystémů</h3>
@@ -122,3 +122,8 @@ Soubor s výstupem pro klasifikační algoritmus Multilayer perceptron vypadá n
 <h2 name=design> 4. Návrh systému</h2>
 
 <p>Systém vyvíjený v rámci tohoto projektu přídá třídy pro <b>klasifikaci vektorů příznaků</b>. Úprava stávající aplikace proběhne v balíku <b><i>icp.application.classification</b></i>, kam budou přidány výše zmíněné třídy - ty budou sloužit jako samostatné moduly, nemělo by tedy být nutné provádět úpravy na již implementovaných třídách. Uživatelské rozhraní(MainFrame z balíku <b><i>icp.online.gui</b></i>) bude rozšířeno o možnosti použití těchto tříd. </p>
+
+<p>
+Diagram tříd, které budou implementovány :
+</p>
+<img src="https://cloud.githubusercontent.com/assets/14957591/14473594/271fcec2-00f9-11e6-8180-0f0b17c28274.jpg" alt="obrázek - znázornění kontextu systému a jeho využití uživatelem" alt="image - class diagram" allign=middle>
