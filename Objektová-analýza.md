@@ -124,6 +124,7 @@ Soubor s výstupem pro klasifikační algoritmus Multilayer perceptron vypadá n
 <p>Systém vyvíjený v rámci tohoto projektu přídá třídy pro <b>klasifikaci vektorů příznaků</b>. Úprava stávající aplikace proběhne v balíku <b><i>icp.application.classification</b></i>, kam budou přidány výše zmíněné třídy - ty budou sloužit jako samostatné moduly, nemělo by tedy být nutné provádět úpravy na již implementovaných třídách. Uživatelské rozhraní(MainFrame z balíku <b><i>icp.online.gui</b></i>) bude rozšířeno o možnosti použití těchto tříd. </p>
 
 <p>
-Diagram tříd, které budou implementovány :
+Diagram tříd : 
+- třídy DeepBeliefNetwork a StackedDenoisingAutoencoder budou implementovány
 </p>
 <img src="https://cloud.githubusercontent.com/assets/14957591/14473594/271fcec2-00f9-11e6-8180-0f0b17c28274.jpg" alt="obrázek - znázornění kontextu systému a jeho využití uživatelem" alt="image - class diagram" allign=middle>
