@@ -125,7 +125,8 @@ Soubor s výstupem pro klasifikační algoritmus Multilayer perceptron vypadá n
 
 <p>
 Diagram tříd : 
+</p>
 </br>
 - třídy DeepBeliefNetwork a StackedDenoisingAutoencoder budou implementovány
-</p>
+
 <img src="https://cloud.githubusercontent.com/assets/14957591/14473594/271fcec2-00f9-11e6-8180-0f0b17c28274.jpg" alt="obrázek - znázornění kontextu systému a jeho využití uživatelem" alt="image - class diagram" allign=middle>
