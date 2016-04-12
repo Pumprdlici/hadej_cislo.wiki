@@ -34,15 +34,15 @@ Celková časová náročnost je odhadována na 150-200 hod
     <tr><td>4</td><td>Struktura knihovny DeepLearning4J</td><td>Přemysl Kouba</td><td>4 hod</td><td>5 hod</td></tr><tr>
     <tr><td>4</td><td>Schůzka se zadavatelem</td><td>Všichni</td><td>1 hod/os</td><td>1 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>5-6</td><td>Seznámení s Maven</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
-<tr><td>5-6</td><td>První menší programy na rozběhání DeepLearning</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
+<tr><td>5-6</td><td>Seznámení s Maven</td><td>Všichni</td><td>4 hod/os</td><td>5</td></tr>
+<tr><td>5-6</td><td>První menší programy na rozběhání DeepLearning</td><td>Všichni</td><td>4 hod/os</td><td>3</td></tr>
 <tr><td>5-6</td><td>Objektová analýza</td><td>Přemysl Kouba</td><td>6 hod</td><td>7 hod</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>7</td><td>Upravit GUI</td><td>Miroslav Havlíček</td><td>3 hod</td><td>3 hod</td></tr>
 <tr><td>7</td><td>Skupinová schůzka</td><td>Všichni</td><td>1 hod/os</td><td>2 hod/os</td></tr>
 <tr><td>7</td><td>Implementace DeepBeliefNetworks</td><td>Všichni</td><td>2 hod/os</td><td>2 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>8</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
+<tr><td>8</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>2</td></tr>
 <tr><td>8</td><td>Odstranit chyby v importech DBN</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
 <tr><td>8</td><td>Napojit GUI</td><td>David Bohmann + Miroslav Havlíček</td><td>2 hod/os</td><td>...</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
