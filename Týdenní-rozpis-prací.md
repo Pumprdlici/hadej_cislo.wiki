@@ -43,8 +43,10 @@ Celková časová náročnost je odhadována na 150-200 hod
 <tr><td>7</td><td>Implementace DeepBeliefNetworks</td><td>Všichni</td><td>2 hod/os</td><td>2 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>8</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>2</td></tr>
-<tr><td>8</td><td>Odstranit chyby v importech DBN</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
-<tr><td>8</td><td>Napojit GUI</td><td>David Bohmann + Miroslav Havlíček</td><td>2 hod/os</td><td>...</td></tr>
+<tr><td>8</td><td>Odstranit chyby v importech DBN</td><td>Všichni</td><td>4 hod/os</td><td>2</td></tr>
+<tr><td>8</td><td>Napojit GUI</td><td>David Bohmann + Miroslav Havlíček</td><td>2 hod/os</td><td>0</td></tr>
+<tr><td>8</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
+<tr><td>8</td><td>Dokončit implementaci DeepBeliefNetwork podle zadavatele</td><td>Všichni</td><td>8 hod/os</td><td>...</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
    <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>51 hod</td></tr>
   </tbody>
