@@ -12,6 +12,8 @@
     <tr><td>14. 3. 2016</td><td>1.3</td><td>Přidán rozpis na 5.týden, vyplněn čas za 4. týden</td><td>David Bohmann</td></tr>
 <tr><td>22. 3. 2016</td><td>1.4</td><td>Úkoly z 5. týdne nesplněny/splněny pouze částečně, na další týden zůstává rozpis stejný</td><td>David Bohmann</td></tr>
 <tr><td>6. 4. 2016</td><td>1.5</td><td>Vyplněn čas za 5,6. týden, přidán již splněný 7. týden, přidán rozpis na 8. týden</td><td>David Bohmann</td></tr>
+<tr><td>12. 4. 2016</td><td>1.6</td><td>Vyplněn čas za 8. týden, přidán rozpis na 9. týden</td><td>Miroslav Havlíček</td></tr>
+
   </tbody>
 </table>
 ___
@@ -45,8 +47,8 @@ Celková časová náročnost je odhadována na 150-200 hod
 <tr><td>8</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>2</td></tr>
 <tr><td>8</td><td>Odstranit chyby v importech DBN</td><td>Všichni</td><td>4 hod/os</td><td>2</td></tr>
 <tr><td>8</td><td>Napojit GUI</td><td>David Bohmann + Miroslav Havlíček</td><td>2 hod/os</td><td>0</td></tr>
-<tr><td>8</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
-<tr><td>8</td><td>Dokončit implementaci DeepBeliefNetwork podle zadavatele</td><td>Všichni</td><td>8 hod/os</td><td>...</td></tr>
+<tr><td>9</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
+<tr><td>9</td><td>Dokončit implementaci DeepBeliefNetwork podle zadavatele</td><td>Všichni</td><td>8 hod/os</td><td>...</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
    <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>51 hod</td></tr>
   </tbody>
