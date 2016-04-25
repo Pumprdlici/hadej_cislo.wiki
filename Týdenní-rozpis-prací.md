@@ -14,7 +14,7 @@
 <tr><td>6. 4. 2016</td><td>1.5</td><td>Vyplněn čas za 5,6. týden, přidán již splněný 7. týden, přidán rozpis na 8. týden</td><td>David Bohmann</td></tr>
 <tr><td>12. 4. 2016</td><td>1.6</td><td>Vyplněn čas za 8. týden, přidán rozpis na 9. týden</td><td>Miroslav Havlíček</td></tr>
 <tr><td>19. 4. 2016</td><td>1.7</td><td>Vyplněn čas za 9. týden, přidán rozpis na 10. týden</td><td>David Bohmann</td></tr>
-
+<tr><td>25. 4. 2016</td><td>1.8</td><td>Vyplněn čas za 10. týden, přidán rozpis na 11. týden</td><td>David Bohmann</td></tr>
   </tbody>
 </table>
 ___
@@ -37,25 +37,30 @@ Celková časová náročnost je odhadována na 150-200 hod
     <tr><td>4</td><td>Struktura knihovny DeepLearning4J</td><td>Přemysl Kouba</td><td>4 hod</td><td>5 hod</td></tr><tr>
     <tr><td>4</td><td>Schůzka se zadavatelem</td><td>Všichni</td><td>1 hod/os</td><td>1 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>5-6</td><td>Seznámení s Maven</td><td>Všichni</td><td>4 hod/os</td><td>5</td></tr>
-<tr><td>5-6</td><td>První menší programy na rozběhání DeepLearning</td><td>Všichni</td><td>4 hod/os</td><td>3</td></tr>
-<tr><td>5-6</td><td>Objektová analýza</td><td>Přemysl Kouba</td><td>6 hod</td><td>7 hod</td></tr>
+<tr><td>5-6</td><td>Seznámení s Maven</td><td>Všichni</td><td>4 hod/os</td><td>5 hod/os</td></tr>
+<tr><td>5-6</td><td>První menší programy na rozběhání DeepLearning</td><td>Všichni</td><td>4 hod/os</td><td>3 hod/os</td></tr>
+<tr><td>5-6</td><td>Objektová analýza</td><td>Přemysl Kouba</td><td>6 hod</td><td>10 hod</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>7</td><td>Upravit GUI</td><td>Miroslav Havlíček</td><td>3 hod</td><td>3 hod</td></tr>
 <tr><td>7</td><td>Skupinová schůzka</td><td>Všichni</td><td>1 hod/os</td><td>2 hod/os</td></tr>
 <tr><td>7</td><td>Implementace DeepBeliefNetworks</td><td>Všichni</td><td>2 hod/os</td><td>2 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>8</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>2 hod/os</td></tr>
-<tr><td>8</td><td>Odstranit chyby v importech DBN</td><td>Všichni</td><td>4 hod/os</td><td>2 hos/os</td></tr>
-<tr><td>8</td><td>Napojit GUI</td><td>David Bohmann + Miroslav Havlíček</td><td>2 hod/os</td><td>...</td></tr>
+<tr><td>8</td><td>Odstranit chyby v importech DBN</td><td>Všichni</td><td>4 hod/os</td><td>2 hod/os</td></tr>
+<tr><td>8</td><td>Napojit GUI</td><td>David Bohmann + Miroslav Havlíček</td><td>2 hod/os</td><td>1 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>9</td><td>Dokončit implementaci DeepBeliefNetwork podle zadavatele</td><td>Všichni</td><td>8 hod/os</td><td>5 hod/os</td></tr>
 <tr><td>9</td><td>Týmová schůze</td><td>Všichni</td><td>2 hod/os</td><td>2 hod/os</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>10</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
-<tr><td>10</td><td>Dokončit metodu classify v DBN</td><td>Přemysl Kouba</td><td>3 hod</td><td>...</td></tr>
-<tr><td>10</td><td>Implementace třídy StackedAutoencoder na principu DBN</td><td>Všichni</td><td>6 hod/os</td><td>...</td></tr>
+<tr><td>10</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>1 hod/os</td></tr>
+<tr><td>10</td><td>Dokončit metodu classify v DBN</td><td>Přemysl Kouba</td><td>3 hod</td><td>6 hod</td></tr>
+<tr><td>10</td><td>Implementace třídy StackedAutoencoder na principu DBN</td><td>Všichni</td><td>6 hod/os</td><td>4 hod/os</td></tr>
 <tr><td>10</td><td>Testování třídy DeepBeliefNetwork</td><td>David Bohmann</td><td>4 hod</td><td>...</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>11</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
+<tr><td>11</td><td>Doladit GUI, napojit všechny komponenty</td><td>Miroslav Havlíček</td><td>3 hod</td><td>...</td></tr>
+<tr><td>11</td><td>Vyřešit problémy s ukládáním a načítáním</td><td>Všichni</td><td>4 hod/os</td><td>...</td></tr>
+<tr><td>11</td><td>Testování třídy StackedAutoEncoder</td><td>David Bohmann + Přemysl Kouba</td><td>4 hod</td><td>...</td></tr>
    <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>SPOČÍTAT!</td></tr>
   </tbody>
 </table>
