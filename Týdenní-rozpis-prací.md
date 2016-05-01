@@ -15,6 +15,7 @@
 <tr><td>12. 4. 2016</td><td>1.6</td><td>Vyplněn čas za 8. týden, přidán rozpis na 9. týden</td><td>Miroslav Havlíček</td></tr>
 <tr><td>19. 4. 2016</td><td>1.7</td><td>Vyplněn čas za 9. týden, přidán rozpis na 10. týden</td><td>David Bohmann</td></tr>
 <tr><td>25. 4. 2016</td><td>1.8</td><td>Vyplněn čas za 10. týden, přidán rozpis na 11. týden</td><td>David Bohmann</td></tr>
+<tr><td>1. 5. 2016</td><td>1.8</td><td>Vyplněn čas za prozatím splněné úkoly v 11. týdnu, přidán prozatimní součet hodin</td><td>David Bohmann</td></tr>
   </tbody>
 </table>
 ___
@@ -63,6 +64,6 @@ Celková časová náročnost je odhadována na 150-200 hod
 <tr><td>11</td><td>Testování třídy StackedAutoEncoder</td><td>David Bohmann + Přemysl Kouba</td><td>4 hod/os</td><td>...</td></tr>
 <tr><td>11</td><td>Testování třídy DeepBeliefNetwork</td><td>David Bohmann + Přemysl Kouba</td><td>4 hod/os</td><td>...</td></tr>
 <tr><td>11</td><td>Sepsat protokol o testování</td><td>VŠICHNI</td><td>3 hod/os</td><td>...</td></tr>
-   <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>SPOČÍTAT!</td></tr>
+   <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>164</td></tr>
   </tbody>
 </table>
