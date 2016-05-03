@@ -15,8 +15,8 @@
 <tr><td>12. 4. 2016</td><td>1.6</td><td>Vyplněn čas za 8. týden, přidán rozpis na 9. týden</td><td>Miroslav Havlíček</td></tr>
 <tr><td>19. 4. 2016</td><td>1.7</td><td>Vyplněn čas za 9. týden, přidán rozpis na 10. týden</td><td>David Bohmann</td></tr>
 <tr><td>25. 4. 2016</td><td>1.8</td><td>Vyplněn čas za 10. týden, přidán rozpis na 11. týden</td><td>David Bohmann</td></tr>
-<tr><td>1. 5. 2016</td><td>1.8</td><td>Vyplněn čas za prozatím splněné úkoly v 11. týdnu, přidán prozatimní součet hodin</td><td>David Bohmann</td></tr>
-<tr><td>3. 5. 2016</td><td>1.8</td><td>Vyplněn čas za 11. týden, přidán rozpis na 12. týden</td><td>David Bohmann</td></tr>
+<tr><td>1. 5. 2016</td><td>1.9</td><td>Vyplněn čas za prozatím splněné úkoly v 11. týdnu, přidán prozatimní součet hodin</td><td>David Bohmann</td></tr>
+<tr><td>3. 5. 2016</td><td>1.10</td><td>Vyplněn čas za 11. týden, přidán rozpis na 12. týden</td><td>David Bohmann</td></tr>
   </tbody>
 </table>
 ___
