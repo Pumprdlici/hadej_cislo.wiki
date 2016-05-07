@@ -24,7 +24,7 @@ This document serves as a **protocol of testing of new classification algorithms
 
 ## 2. Testing schema
 
-For feature extrataction we used _Wavlet Transformation_, _Matching Pursuit_ and _Filter and Subsampling_. Those algorithms were already optimized by teams from previous years, so we use default parameters of extraction algorithm for testing classification algorithms and the measurement will be executed with **5 training of algorithm**, due tu nondeterministic character.
+For feature extraction we used _Wavlet Transformation_, _Matching Pursuit_ and _Filter and Subsampling_. Those algorithms were already optimized by teams from previous years, so we use default parameters of extraction algorithm for testing classification algorithms and the measurement will be executed with **5 training of algorithm**, due to nondeterministic character.
 
 We will be testing 2 new algorithms – _Deep Belief Network_ and _Stacked Denoising Autoencoder_.  It is necessary to try out various settings of tested algorithms. The specific values of parameters are dependent on tester and his knowledge about algorithms.
 
@@ -58,6 +58,7 @@ Due to a **nondeterministic character of classifier** we have to repeat training
 **Feature extraction algorithm:**
 
 * _Matching Pursuit_
+
    We used this setting: EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 8, SKIP_SAMPLES = 175
 
    This combination achieved the best results as we can see in the table below. The optimal parameters we found are **2766 iteration** and **24 neurons**.
@@ -128,4 +129,5 @@ This algorithm _does not have big differences in accuracy_ between combinations 
 According to results of tests we can say, that **Stacked Denoisning Autoencoder** in combination with **Matching Pursuit algorithm** is _the most suitable combination for this application_. Even though the average accuracy is not the same as the accuracy of default combination, it is _only 1 % lower_ so we would say it _is not significant difference_. 
 
 Both of new classifying algorithms work with the **accuracy greater than 50 %**. Especially **SDA classifier** works really good with every extraction algorithm we tested and **the combination with MP algorithm is more successful than human**. The** DNB algorithm** work most properly with **MP algorithm**, but still its **average accuracy is lower than human accuracy**.
+
 To sum up we are **satisfied with the accuracy of Stacked Denoisning Autoencoder**, but we thing that with more testing, better parameters could be found that will improve average accuracy.  But with the large number of various settings and their combination, it is almost impossible to test every single one in this project.
