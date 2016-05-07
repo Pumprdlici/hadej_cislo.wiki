@@ -1,7 +1,7 @@
 # Testing protocol
 
 ___
-## Obsah
+## Content
 
 [1. Introduction](#1-introduction)
 
