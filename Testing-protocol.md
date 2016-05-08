@@ -89,7 +89,7 @@ Due to a **nondeterministic character of classifier** we have to repeat training
 After many test we find out, that the **DNB classifier** is most accurate, when **Matching Pursuit extraction algorithm** is used.  We tried to set different parameters for **DBN**, but the results were significantly worse. Some setting _did not even get above_ **11 %** and that is a probability of random choice.
 
 ### 4.2 Stacked Denoising Autoencoder
-This classifier has also **nondeterministic character** so we must repeat the training with the same parameters **5 times** in order to get accuracy. ).  Parameters we changed in this test are **number of iterations** and **number of neurons** in network.
+This classifier has also **nondeterministic character** so we must repeat the training with the same parameters **5 times** in order to get more accurate results.  Parameters we changed in this test are **number of iterations** and **number of neurons** in network.
 
 **Feature extraction algorithm:**
 
@@ -112,8 +112,8 @@ This classifier has also **nondeterministic character** so we must repeat the tr
 
    We used this setting: EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 8, SKIP_SAMPLES = 175
 
-   This combination is _better, than every single combination of_** DNB and specific extraction algorithm**, but 
-   it is a little bit _less accurate than_ **SDA and MP algorithm**. The best result we achieved is **68 % accuracy**,    while parameters for SDA were **816 iteration **and **25 neurons**.
+   This combination is _better, than every single combination of_ **DNB and specific extraction algorithm**, but 
+   it is a little bit _less accurate than_ **SDA and MP algorithm**. The best result we achieved is **68 % accuracy**,    while parameters for SDA were **816 iteration** and **25 neurons**.
 
 * _Wavlet Transformation_
 
@@ -128,6 +128,6 @@ This algorithm _does not have big differences in accuracy_ between combinations 
 ## 5. Conclusion
 According to results of tests we can say, that **Stacked Denoisning Autoencoder** in combination with **Matching Pursuit algorithm** is _the most suitable combination for this application_. Even though the average accuracy is not the same as the accuracy of default combination, it is _only 1 % lower_ so we would say it _is not significant difference_. 
 
-Both of new classifying algorithms work with the **accuracy greater than 50 %**. Especially **SDA classifier** works really good with every extraction algorithm we tested and **the combination with MP algorithm is more successful than human**. The** DNB algorithm** work most properly with **MP algorithm**, but still its **average accuracy is lower than human accuracy**.
+Both of new classifying algorithms work with the **accuracy greater than 50 %**. Especially **SDA classifier** works really good with every extraction algorithm we tested and **the combination with MP algorithm is more successful than human**. The **DNB algorithm** work most properly with **MP algorithm**, but still its **average accuracy is lower than human accuracy**.
 
 To sum up we are **satisfied with the accuracy of Stacked Denoisning Autoencoder**, but we thing that with more testing, better parameters could be found that will improve average accuracy.  But with the large number of various settings and their combination, it is almost impossible to test every single one in this project.
