@@ -63,11 +63,14 @@ Celková časová náročnost je odhadována na 150-200 hod
 <tr><td>11</td><td>Vyřešit problémy s ukládáním a načítáním</td><td>David Bohmann</td><td>4 hod</td><td>4 hod</td></tr>
 <tr><td>11</td><td>Úprava kódu, komentáře</td><td>David Bohmann</td><td>2 hod</td><td>3 hod</td></tr>
 <tr><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>12</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
-<tr><td>12</td><td>Testování třídy StackedAutoEncoder</td><td>David Bohmann</td><td>8 hod</td><td>...</td></tr>
-<tr><td>12</td><td>Testování třídy DeepBeliefNetwork</td><td>Přemysl Kouba</td><td>8 hod</td><td>...</td></tr>
-<tr><td>12</td><td>Sepsat protokol o testování</td><td>Miroslav Havlíček</td><td>6 hod</td><td>...</td></tr>
+<tr><td>12</td><td>Schůze se zadavatelem</td><td>Všichni</td><td>2 hod/os</td><td>1 hod/os</td></tr>
+<tr><td>12</td><td>Testování třídy StackedAutoEncoder</td><td>David Bohmann</td><td>8 hod</td><td>10 hod</td></tr>
+<tr><td>12</td><td>Testování třídy DeepBeliefNetwork</td><td>Přemysl Kouba</td><td>8 hod</td><td>10 hod</td></tr>
+<tr><td>12</td><td>Sepsat protokol o testování</td><td>Miroslav Havlíček</td><td>6 hod</td><td>7 hod</td></tr>
 <tr><td>12</td><td>Připravit prezentaci</td><td>David Bohmann</td><td>4 hod</td><td>...</td></tr>
-   <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>171</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13</td><td>Závěrečná schůze se zadavatelem</td><td>Všichni</td><td>1 hod/os</td><td>...</td></tr>
+<tr><td>13</td><td>Příprava na prezentaci</td><td>Všichni</td><td>2 hod/os</td><td>...</td></tr>
+   <tr><td></td><td>CELKEM ODPRACOVÁNO</td><td>VŠICHNI</td><td></td><td>201</td></tr>
   </tbody>
 </table>
