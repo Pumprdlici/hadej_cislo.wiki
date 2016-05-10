@@ -35,12 +35,12 @@ This part will serve for **comparison of accuracy** between our algorithm and th
 _MLP Classifier_ is nondeterministic classifier, so we will run the training 5 times with the same parameters. 
 The optimal setting for combination of _MPL Classifier_ and _Wavlet Transformation_ is:
 
-**MLP**: input neurons = 48, middle neurons = 8, output neurons = 1 and iterations = 4000.
+**MLP**: input neurons = **48**, middle neurons = **8**, output neurons = **1** and iterations = **4000**.
 
 **Wavlet Transformation**: number of samples (EPOCH_SIZE) = 512, FEATURE_SIZE = 16 WAVELETNAME = 8 number if samples, from the beginning of epoch, to be ignored (SKIP_SAMPLES) = 175
 
 Results:
-EPOCH_SIZE: 512 FEATURE_SIZE: 16 WAVELETNAME: 8 SKIP_SAMPLES: 175
+EPOCH_SIZE: 512 FEATURE_SIZE: **16** WAVELETNAME: **8** SKIP_SAMPLES: **175**
 <table>
 <thead><td>Training number</td><td>Total points (of 2060)</td><td>Perfect guess</td><td>Accuracy [%]</td></thead>
 <tr><td>1</td><td>1456</td><td>127</td><td>61.6504854368932</td></tr>
@@ -57,13 +57,13 @@ Due to a **nondeterministic character of classifier** we have to repeat training
 
 **Network configuration:**
 
-The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = 48, outputNum = 2, seed = 123, listenerFreq = 277. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
+The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = **48**, outputNum = **2**, seed = **123**, listenerFreq = **277**. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
 ![DNB configuration](https://github.com/Pumprdlici/hadej_cislo/blob/finishing-classifying/images/DNB_SDA/DNB.png)
 **Feature extraction algorithm:**
 
 * _Matching Pursuit_
 
-   We used this setting: EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 8, SKIP_SAMPLES = 175
+   We used this setting: EPOCH_SIZE = **512**, DOWN_SMPL_FACTOR = **8**, SKIP_SAMPLES = **175**
 
    This combination achieved the best results as we can see in the table below. The optimal parameters we found are **2766 iteration** and **24 neurons**.
 
@@ -78,13 +78,13 @@ The build of network is on following picture. These parameters are the same for 
 
 * _Filter and Subsampling_
 
-   We used this setting: EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 8, SKIP_SAMPLES = 175
+   We used this setting: EPOCH_SIZE = **512**, DOWN_SMPL_FACTOR = **8**, SKIP_SAMPLES = **175**
 
    This combination was not that accurate as a combination with Matching Pursuit. The best result we achieved is **53 % accuracy**, while parameters for DBN were **9418 iteration** and **42 neurons**.
 
 * _Wavlet Transformation_
 
-   We used this setting: EPOCH_SIZE: 512 FEATURE_SIZE: 16 WAVELETNAME: 8 SKIP_SAMPLES: 175
+   We used this setting: EPOCH_SIZE: **512**, FEATURE_SIZE: **16**, WAVELETNAME: **8**, SKIP_SAMPLES: **175**
 
    This combination has almost the same results as a combination of DBN classifier and FaS feature extraction. We achieved **52 % accuracy**, while parameters were **8947 iteration** and **40 neurons**.
 
@@ -97,13 +97,13 @@ This classifier has also **nondeterministic character** so we must repeat the tr
 
 **Network configuration:**
 
-The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = 48, outputNum = 2, seed = 123, listenerFreq = 277. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
+The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = **48**, outputNum = **2**, seed = **123**, listenerFreq = **277**. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
 ![SDA configuration](https://github.com/Pumprdlici/hadej_cislo/blob/finishing-classifying/images/DNB_SDA/SDA.png)
 **Feature extraction algorithm:**
 
 * _Matching Pursuit_
 
-   We used this setting: EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 8, SKIP_SAMPLES = 175
+   We used this setting: EPOCH_SIZE = **512**, DOWN_SMPL_FACTOR = **8**, SKIP_SAMPLES = **175**
 
    This combination achieved the best results as we can see in the table below. The optimal parameters we found are **439    iteration** and **21 neurons**.
 
@@ -118,14 +118,14 @@ The build of network is on following picture. These parameters are the same for 
 
 * _Filter and Subsampling_
 
-   We used this setting: EPOCH_SIZE = 512, DOWN_SMPL_FACTOR = 8, SKIP_SAMPLES = 175
+   We used this setting: EPOCH_SIZE = **512**, DOWN_SMPL_FACTOR = **8**, SKIP_SAMPLES = **175**
 
    This combination is _better, than every single combination of_ **DNB and specific extraction algorithm**, but 
    it is a little bit _less accurate than_ **SDA and MP algorithm**. The best result we achieved is **68 % accuracy**,    while parameters for SDA were **816 iteration** and **25 neurons**.
 
 * _Wavlet Transformation_
 
-   We used this setting: EPOCH_SIZE: 512 FEATURE_SIZE: 16 WAVELETNAME: 8 SKIP_SAMPLES: 175
+   We used this setting: EPOCH_SIZE: **512**, FEATURE_SIZE: **16**, WAVELETNAME: **8**, SKIP_SAMPLES: **175**
 
    This combination is more accurate than the previous one, but still _less accurate than SDA with MP algorithm_. 
    We achieved **72 % accuracy**, while parameters were **959 iteration** and **39 neurons**.
