@@ -56,6 +56,7 @@ EPOCH_SIZE: 512 FEATURE_SIZE: 16 WAVELETNAME: 8 SKIP_SAMPLES: 175
 Due to a **nondeterministic character of classifier** we have to repeat training with the same parameters several times (5 times in this case).  Parameters we changed in this test are **number of iterations** and **number of neurons** in network.
 
 **Network configuration:**
+
 The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = 48, outputNum = 2, seed = 123, listenerFreq = 277. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
 
 **Feature extraction algorithm:**
@@ -95,6 +96,7 @@ After many test we find out, that the **DNB classifier** is most accurate, when 
 This classifier has also **nondeterministic character** so we must repeat the training with the same parameters **5 times** in order to get more accurate results.  Parameters we changed in this test are **number of iterations** and **number of neurons** in network.
 
 **Network configuration:**
+
 The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = 48, outputNum = 2, seed = 123, listenerFreq = 277. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
 
 **Feature extraction algorithm:**
