@@ -37,7 +37,7 @@ The optimal setting for combination of _MPL Classifier_ and _Wavlet Transformati
 
 **MLP**: input neurons = **48**, middle neurons = **8**, output neurons = **1** and iterations = **4000**.
 
-**Wavlet Transformation**: number of samples (EPOCH_SIZE) = 512, FEATURE_SIZE = 16 WAVELETNAME = 8 number if samples, from the beginning of epoch, to be ignored (SKIP_SAMPLES) = 175
+**Wavlet Transformation**: number of samples (EPOCH_SIZE) = **512**, FEATURE_SIZE = **16**, WAVELETNAME = **8**, number if samples, from the beginning of epoch, to be ignored (SKIP_SAMPLES) = **175**
 
 Results:
 EPOCH_SIZE: 512 FEATURE_SIZE: **16** WAVELETNAME: **8** SKIP_SAMPLES: **175**
