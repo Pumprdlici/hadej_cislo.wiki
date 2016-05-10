@@ -57,7 +57,7 @@ Due to a **nondeterministic character of classifier** we have to repeat training
 
 **Network configuration:**
 
-The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = **48**, outputNum = **2**, seed = **123**, listenerFreq = **1/10 * iteration**. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
+The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = **48**, outputNum = **2**, seed = **123**, listenerFreq = **(1/10 * iteration)**. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
 ![DNB configuration](https://github.com/Pumprdlici/hadej_cislo/blob/finishing-classifying/images/DNB_SDA/DNB.png)
 **Feature extraction algorithm:**
 
@@ -97,7 +97,7 @@ This classifier has also **nondeterministic character** so we must repeat the tr
 
 **Network configuration:**
 
-The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = **48**, outputNum = **2**, seed = **123**, listenerFreq = **1/10 * iteration**. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
+The build of network is on following picture. These parameters are the same for every feature extraction configuration  numRows = **48**, outputNum = **2**, seed = **123**, listenerFreq = **(1/10 * iteration)**. And in every specific extraction algorithm are specified parameters iteration and neuronCount.
 ![SDA configuration](https://github.com/Pumprdlici/hadej_cislo/blob/finishing-classifying/images/DNB_SDA/SDA.png)
 **Feature extraction algorithm:**
 
