@@ -28,7 +28,7 @@ E-mail: bohmannd@gmail.com
 ___
 **Miroslav Havlíček**
 
-E-mail: mirha2009@seznam.cz
+E-mail: mirha2009(at)seznam.cz
 
 ___
 **Přemysl Kouba**
